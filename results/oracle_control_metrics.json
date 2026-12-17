@@ -1,0 +1,11 @@
+{
+  "dataset": "oracle",
+  "variant": "control",
+  "train_accuracy": 0.8430681228637695,
+  "optimizer": "Adam",
+  "accuracy": 0.776,
+  "error": 0.22399999999999998,
+  "macro_f1": 0.7760869204251029,
+  "seconds": 9.879213327000002,
+  "parameters": 60850
+}

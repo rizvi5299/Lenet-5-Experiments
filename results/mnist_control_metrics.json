@@ -1,0 +1,11 @@
+{
+  "dataset": "mnist",
+  "variant": "control",
+  "train_accuracy": 0.9946666955947876,
+  "optimizer": "Adam",
+  "accuracy": 0.983,
+  "error": 0.017000000000000015,
+  "macro_f1": 0.9828774169744456,
+  "seconds": 20.914224017999913,
+  "parameters": 60850
+}

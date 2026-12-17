@@ -1,0 +1,31 @@
+{
+  "dataset": "mnist",
+  "variant": "original",
+  "train_accuracy": 0.9927999973297119,
+  "optimizer": "SGD",
+  "accuracy": 0.9853,
+  "error": 0.014700000000000046,
+  "macro_f1": 0.9851887429468466,
+  "seconds": 2982.1619761839997,
+  "parameters": 60000,
+  "training_device": "cuda",
+  "seconds_cover_epochs": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ]
+}

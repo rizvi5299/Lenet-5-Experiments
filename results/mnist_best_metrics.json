@@ -1,0 +1,13 @@
+{
+  "dataset": "mnist",
+  "variant": "best",
+  "train_accuracy": 0.9956833124160767,
+  "optimizer": "Adam",
+  "accuracy": 0.9877,
+  "error": 0.012299999999999978,
+  "macro_f1": 0.9875500154720882,
+  "seconds": 17.711813678,
+  "parameters": 60850,
+  "module__activation": "gelu",
+  "module__pooling": "learned"
+}

@@ -1,0 +1,4 @@
+{
+  "module__activation": "gelu",
+  "module__pooling": "learned"
+}
